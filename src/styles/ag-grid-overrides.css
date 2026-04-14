@@ -1,0 +1,27 @@
+.ag-theme-quartz {
+  --ag-font-family: "Aptos", "Segoe UI Variable", "IBM Plex Sans", "Helvetica Neue", sans-serif;
+  --ag-background-color: #ffffff;
+  --ag-foreground-color: #20292d;
+  --ag-header-background-color: #f6faf9;
+  --ag-header-foreground-color: #3a464d;
+  --ag-border-color: #dce4e2;
+  --ag-row-border-color: #edf1f4;
+  --ag-odd-row-background-color: #fbfcfc;
+  --ag-selected-row-background-color: rgba(0, 109, 104, 0.09);
+  --ag-row-hover-color: rgba(0, 109, 104, 0.06);
+  --ag-border-radius: 0;
+}
+
+.ag-theme-quartz .ag-header-cell-label {
+  font-weight: 800;
+}
+
+.ag-theme-quartz .ag-floating-filter-input {
+  border-radius: 6px;
+}
+
+.ag-theme-quartz .ag-paging-panel {
+  border-top: 1px solid var(--color-line);
+  color: var(--color-muted);
+  font-weight: 700;
+}

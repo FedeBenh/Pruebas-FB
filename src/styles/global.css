@@ -1,0 +1,77 @@
+:root {
+  --color-bg: #f4f7f6;
+  --color-surface: #ffffff;
+  --color-surface-muted: #eef3f2;
+  --color-text: #20292d;
+  --color-muted: #65737c;
+  --color-line: #dce4e2;
+  --color-teal: #006d68;
+  --color-green: #12805c;
+  --color-amber: #b7791f;
+  --color-steel: #2f6f9f;
+  --color-danger: #d14f3f;
+  --shadow-sm: 0 10px 24px rgba(32, 41, 45, 0.07);
+  --shadow-md: 0 18px 44px rgba(32, 41, 45, 0.1);
+  --radius: 8px;
+  font-family: "Aptos", "Segoe UI Variable", "IBM Plex Sans", "Helvetica Neue", sans-serif;
+  color: var(--color-text);
+  background: var(--color-bg);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  background: var(--color-bg);
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background:
+    linear-gradient(135deg, rgba(0, 109, 104, 0.08), transparent 34%),
+    linear-gradient(180deg, #fbfcfc 0%, var(--color-bg) 44%, #edf3f1 100%);
+  color: var(--color-text);
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid rgba(0, 109, 104, 0.22);
+  outline-offset: 2px;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.sectionEyebrow {
+  display: inline-flex;
+  align-items: center;
+  min-height: 20px;
+  color: var(--color-teal);
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
